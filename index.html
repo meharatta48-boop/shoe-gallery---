@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shoe Gallery</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <link rel="icon" href="assets/images/logo.png" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="logo">
+        <img src="assets/images/logo.png" width="160" alt="logo" />
+      </div>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+
+      <div class="nav-icons">
+        <div class="icon-wrapper">
+          <a href="wishlist.html">
+            <i class="ri-heart-line" id="wishlist-icon"></i>
+            <span class="count" id="wishCount">0</span>
+          </a>
+        </div>
+        <div class="icon-wrapper">
+          <a href="cart.html">
+            <i class="ri-shopping-cart-line" id="cart-icon"></i>
+            <span class="count" id="cartCount">0</span>
+          </a>
+        </div>
+        <i class="ri-menu-3-line menu-toggle" id="menu-toggle"></i>
+      </div>
+    </nav>
+
+    <!-- Hero Slider -->
+    <section class="hero-slider">
+      <div class="slides">
+        <div class="slide active">
+          <img src="assets/images/banner1.webp" alt="Slider 1" />
+          <div class="hero-text">
+            <h1>Step Into Style</h1>
+            <p>Discover the latest trends in women's footwear.</p>
+            <button class="btn"><a href="#">Shop Now</a></button>
+          </div>
+        </div>
+        <div class="slide">
+          <img src="assets/images/banner1-a.webp" alt="Slider 2" />
+          <div class="hero-text">
+            <h1>Walk with Confidence</h1>
+            <p>Elegant, comfortable, and made just for you.</p>
+            <button class="btn"><a href="">Explore Now</a></button>
+          </div>
+        </div>
+        <div class="slide">
+          <img src="assets/images/banner1-b.webp" alt="Slider 3" />
+          <div class="hero-text">
+            <h1>Every Step Matters</h1>
+            <p>From casual khussas to bold heels — find your match.</p>
+            <button class="btn"><a href="">View Collection</a></button>
+          </div>
+        </div>
+      </div>
+
+      <button class="arrow left" id="prev">
+        <i class="ri-arrow-left-s-line"></i>
+      </button>
+      <button class="arrow right" id="next">
+        <i class="ri-arrow-right-s-line"></i>
+      </button>
+
+      <div class="dots" id="dots"></div>
+    </section>
+    <!-- ================================ -->
+    <!-- procucts section -->
+    <!-- ================================ -->
+    <!-- Featured Products -->
+    <section class="products-section">
+      <h2 class="section-title">Featured Khussas</h2>
+      <div id="featured" class="product-grid"></div>
+    </section>
+    <!-- banner news-letter -->
+    <scetion class="news-letter">
+      <form class="news-letter-form">
+        <input type="text" placeholder="subscribe" />
+        <button class="sub-btn">Subscribe</button>
+      </form>
+    </scetion>
+    <!-- ================================ -->
+    <!-- procucts section -->
+    <!-- ================================ -->
+    <!-- New Arrival -->
+    <section class="products-section">
+      <h2 class="section-title">New Arrivals</h2>
+      <div id="newArrival" class="product-grid"></div>
+    </section>
+    <!-- category banner section -->
+    <section class="two-img">
+      <img src="assets/images/banner-left.webp" alt="" />
+      <img src="assets/images/banner-right.webp" alt="" />
+    </section>
+    <!-- ========== FOOTER SECTION ========== -->
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- Logo and About -->
+        <div class="footer-about">
+          <img
+            src="assets/images/logo.png"
+            alt="Shoe Store Logo"
+            class="footer-logo"
+          />
+          <p>
+            Discover the latest trends in shoes with comfort and style. Step up
+            your fashion game with our premium collection.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Shop</a></li>
+            <li><a href="wishlist.html">Wishlist</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Customer Support -->
+        <div class="footer-support">
+          <h3>Customer Support</h3>
+          <ul>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Shipping & Returns</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+          </ul>
+        </div>
+
+        <!-- Social Media -->
+        <div class="footer-social">
+          <h3>Follow Us</h3>
+          <div class="social-icons">
+            <a href="#"><i class="ri-facebook-fill"></i></a>
+            <a href="#"><i class="ri-instagram-fill"></i></a>
+            <a href="#"><i class="ri-twitter-x-line"></i></a>
+            <a href="#"><i class="ri-youtube-fill"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          © 2025 <span>ShoeStore</span>. All rights reserved. Made with ❤️ by
+          Mehar Atta
+        </p>
+      </div>
+    </footer>
+
+    <script type="module" src="assets/js/script.js"></script>
+  </body>
+</html>
